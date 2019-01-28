@@ -1,13 +1,11 @@
-### ORB-SLAM2_for_WINDOWS repository
-
-forked from phdsky/ORBSLAM24Windows
+forked from [phdsky/ORBSLAM24Windows](https://github.com/phdsky/ORBSLAM24Windows)
 
 ## Tested Build Env.
 Cmake-3.9.5/Visual Studio 2015-update3
 - Opencv-3.3.1 (>2.8)
 - Third party libs-included versions (DBoW2, g2o, Pangolin)
 
-## Build issue
+## Build Issues
 1. DBoW2
 - Cmake configure error: Add "OpenCV_DIR"
 2. g2o
@@ -18,7 +16,7 @@ Cmake-3.9.5/Visual Studio 2015-update3
 - Cmake configure error (automatically done, but): Check paths "EIGEN3_INCLUDE_DIR", "OpenCV_DIR (Build folder)", "Pangolin_DIR (Build folder)"
 - Vs compile error ("back_inserter is not a member of std"): Add "#include <iterator>" in "ORBextractor.cc"
 
-## Run examples
+## Run Examples
 (descriptions from the original project: [ORB_SLAM2](https://github.com/raulmur/ORB_SLAM2))
 
 1. Monocular examples
